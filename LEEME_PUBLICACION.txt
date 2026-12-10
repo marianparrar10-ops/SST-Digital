@@ -1,0 +1,21 @@
+SST DIGITAL - INTEGRACIÓN DE VIDEO Y OFICINA 3D
+
+CONTENIDO
+- index.html: sitio web actualizado con dos secciones nuevas.
+- styles.css: estilos de las secciones de video y visor 3D.
+- media/video-caso-19.mp4: previsualización de video (540p, 10 FPS).
+- media/caso19-poster.jpg: portada del Caso 19.
+- media/oficina-sst.glb: modelo 3D interactivo para el visor web.
+- media/oficina-sst-poster.webp: imagen previa del modelo.
+
+PUBLICACIÓN EN VERCEL
+1. Descomprime este paquete.
+2. En tu repositorio, reemplaza index.html y styles.css por los incluidos aquí.
+3. Sube la carpeta media completa a la raíz del repositorio (junto a index.html).
+4. Haz Commit changes y espera el despliegue de Vercel.
+5. Abre la web y baja a “Video Caso 19” y “Oficina 3D”.
+
+IMPORTANTE
+El video incluido es una previsualización de 138.9 segundos, H.264 960x540 a 10 FPS con audio AAC. No es el render final de Remotion de 1920x1080 a 30 FPS con voz neural solicitado por la guía. Cuando tengas ese MP4 final, reemplázalo por media/video-caso-19.mp4 conservando exactamente ese nombre.
+
+El visor web carga oficina-sst.glb mediante <model-viewer> 4.4.0 desde CDN; por ello necesita conexión a internet para cargar el componente. El GLB es un modelo conceptual interactivo, no un archivo .blend certificado. La portada de oficina es una imagen conceptual de referencia.
